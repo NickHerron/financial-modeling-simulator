@@ -1,0 +1,454 @@
+:root {
+  color: #1c2430;
+  background: #f3efe6;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  line-height: 1.45;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    linear-gradient(#e7dfd0 1px, transparent 1px) 0 0 / 100% 28px,
+    #f3efe6;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+h2 {
+  font-size: 1.35rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+p {
+  margin: 0;
+}
+
+.app-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+.app-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(240px, 0.8fr);
+  gap: 1.5rem;
+  align-items: end;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #cfc6b6;
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  color: #6a5a43;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.lede,
+.panel-note,
+.disclaimer {
+  color: #3d4652;
+}
+
+.disclaimer {
+  padding: 0.9rem 1rem;
+  border: 1px solid #cfc6b6;
+  background: #faf7f1;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.workspace > * {
+  min-width: 0;
+}
+
+.assumption-panel,
+.formula-drawer,
+.split-callout,
+.issue-banner,
+.warning-banner {
+  background: #faf7f1;
+  border: 1px solid #cfc6b6;
+}
+
+.assumption-panel {
+  padding: 1rem;
+  align-self: start;
+  position: sticky;
+  top: 0.75rem;
+  max-height: calc(100vh - 1.5rem);
+  overflow: auto;
+}
+
+.panel-head,
+.section-head,
+.formula-drawer-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.assumption-panel section {
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #e2d9cb;
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.92rem;
+}
+
+.field span,
+.field small {
+  color: #4d5560;
+}
+
+.field-control {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  border: 1px solid #cfc6b6;
+  background: #fff;
+  color: #1c2430;
+  padding: 0.4rem 0.5rem;
+}
+
+.field em {
+  font-style: normal;
+  color: #6a5a43;
+  white-space: nowrap;
+  font-size: 0.78rem;
+}
+
+.text-button {
+  border: 0;
+  background: transparent;
+  color: #1f4e79;
+  cursor: pointer;
+  padding: 0;
+}
+
+.statements {
+  display: grid;
+  gap: 1.4rem;
+  min-width: 0;
+}
+
+.statements > *,
+.table-wrap,
+.chart-frame {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.kpi-strip,
+.metric-list,
+.metric-list.wide {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.kpi-strip {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.figure {
+  display: grid;
+  gap: 0.35rem;
+  text-align: left;
+  border: 1px solid #cfc6b6;
+  background: #faf7f1;
+  padding: 0.85rem 0.9rem;
+  cursor: pointer;
+}
+
+.figure span {
+  color: #4d5560;
+  font-size: 0.82rem;
+}
+
+.figure strong {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 1.15rem;
+}
+
+.figure.cash strong {
+  color: #0f6e6b;
+}
+
+.figure.profit strong {
+  color: #8a3b2a;
+}
+
+.split-callout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(180px, 0.6fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.table-wrap {
+  overflow: auto;
+  border: 1px solid #cfc6b6;
+  background: #faf7f1;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid #e2d9cb;
+  text-align: right;
+  white-space: nowrap;
+}
+
+th:first-child,
+td:first-child {
+  text-align: left;
+}
+
+thead th {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6a5a43;
+  background: #f3efe6;
+}
+
+tfoot td {
+  font-weight: 600;
+  border-top: 2px solid #1c2430;
+}
+
+.chart-frame {
+  border: 1px solid #cfc6b6;
+  background: #faf7f1;
+  padding: 0.5rem 0.25rem 0.25rem;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
+  gap: 1rem;
+}
+
+.metric-list {
+  grid-template-columns: 1fr 1fr;
+  margin: 0.8rem 0;
+}
+
+.metric-list.wide {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.metric-list div {
+  border-top: 1px solid #cfc6b6;
+  padding-top: 0.5rem;
+}
+
+.metric-list dt {
+  color: #4d5560;
+  font-size: 0.82rem;
+}
+
+.metric-list dd {
+  margin: 0.2rem 0 0;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.note-list,
+.issue-banner ul,
+.warning-banner ul {
+  margin: 0.6rem 0 0;
+  padding-left: 1.1rem;
+  color: #3d4652;
+}
+
+.issue-banner,
+.warning-banner {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+}
+
+.issue-banner {
+  border-color: #8a3b2a;
+}
+
+.solid-button {
+  border: 1px solid #1c2430;
+  background: #1c2430;
+  color: #f3efe6;
+  padding: 0.45rem 0.8rem;
+  cursor: pointer;
+}
+
+.save-form,
+.button-row {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.button-row {
+  display: flex;
+}
+
+.empty-state {
+  padding: 1rem;
+  border: 1px dashed #cfc6b6;
+  color: #4d5560;
+}
+
+.tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.tab-bar button {
+  border: 1px solid #cfc6b6;
+  background: transparent;
+  color: #1c2430;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.tab-bar button.active {
+  background: #1c2430;
+  color: #f3efe6;
+  border-color: #1c2430;
+}
+
+.cost-editors section {
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #e2d9cb;
+}
+
+.editor-card {
+  border: 1px solid #e2d9cb;
+  margin: 0 0 0.75rem;
+  padding: 0.7rem;
+}
+
+.formula-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.formula-card {
+  display: grid;
+  gap: 0.4rem;
+  text-align: left;
+  border: 1px solid #cfc6b6;
+  background: #faf7f1;
+  padding: 0.9rem;
+  cursor: pointer;
+}
+
+.formula-card code {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  color: #1f4e79;
+}
+
+.formula-card p {
+  color: #3d4652;
+}
+
+.formula-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(380px, 100%);
+  height: 100vh;
+  padding: 1.2rem;
+  overflow: auto;
+  box-shadow: none;
+  z-index: 5;
+}
+
+.formula-expression,
+.formula-value {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.formula-value {
+  font-size: 1.3rem;
+  margin: 0.6rem 0;
+}
+
+@media (max-width: 980px) {
+  .app-header,
+  .workspace,
+  .kpi-strip,
+  .split-callout,
+  .two-col,
+  .metric-list.wide,
+  .formula-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .assumption-panel {
+    position: static;
+    max-height: none;
+    width: 100%;
+  }
+
+  .app-shell,
+  .workspace,
+  .assumption-panel,
+  .statements,
+  .table-wrap {
+    max-width: 100%;
+  }
+}
